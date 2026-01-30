@@ -69,6 +69,3 @@ To run any of the scripts:
 
 ---
 
-## Academic integrity
-
-This project is submitted as part of LPU coursework. It is expected to be your own work. Do not copy from others or from online sources without proper attribution.
